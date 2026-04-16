@@ -1,0 +1,20 @@
+[Unit]
+Description=Ollama Service
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/ollama serve
+User=ollama
+Group=ollama
+Restart=always
+RestartSec=3
+Environment="PATH=/home/cntt/.local/bin:/usr/local/cuda/bin:/home/cntt/.cargo/bin:/home/cntt/.nvm/versions/node/v20.19.5/bin:/home/cntt/anaconda3/bin:/home/cntt/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"
+Environment="OLLAMA_HOST=0.0.0.0"
+[Install]
+WantedBy=default.target
+
+#curl -fsSL https://ollama.com/install.sh | sh
+#sudo systemctl start ollama
+#sudo systemctl stop ollama
+#sudo systemctl status ollama
+#File located at /etc/systemd/system/ollama.service

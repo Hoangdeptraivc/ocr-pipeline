@@ -1,0 +1,9 @@
+{
+  "Cơ quan ban hành": "Ban chỉ đạo bầu cử DBQH khóa XV và đại biểu HĐND các cấp nhiệm kỳ 2021-2026 Tổ giúp việc",
+  "Số văn bản": "40/TB-TGV",
+  "Ngày tháng năm": "04/03/2021",
+  "Thể loại": "Thông báo",
+  "Trích yếu văn bản": "Phân công nhiệm vụ thành viên Tổ giúp việc Ban Chỉ đạo bầu cử DBQH khóa XV và đại biểu HĐND các cấp tỉnh Hưng Yên, nhiệm kỳ 2021-2026",
+  "Người ký văn bản": "",
+  "Độ Mật": "Thường"
+}

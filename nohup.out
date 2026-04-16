@@ -1,0 +1,185 @@
+/home/cntt/OCR_CELERY/app/models.py:36: UserWarning: Field name "json" in "OCRDataResponse" shadows an attribute in parent "BaseModel"
+  class OCRDataResponse(BaseModel):
+[I 260206 08:22:03 command:168] Visit me at http://0.0.0.0:5555
+[I 260206 08:22:03 command:176] Broker: amqp://guest:**@localhost:5672//
+[I 260206 08:22:03 command:177] Registered tasks: 
+    ['celery.accumulate',
+     'celery.backend_cleanup',
+     'celery.chain',
+     'celery.chord',
+     'celery.chord_unlock',
+     'celery.chunks',
+     'celery.group',
+     'celery.map',
+     'celery.starmap',
+     'dispatch_and_process_task',
+     'ocr_process_task',
+     'resend_webhook_task',
+     'routing_and_preparation_task',
+     'save_results_to_db_task',
+     'send_webhook_task',
+     'verify_queue_task']
+[I 260206 08:22:03 mixins:228] Connected to amqp://guest:**@127.0.0.1:5672//
+[W 260206 08:22:04 inspector:44] Inspect method scheduled failed
+[W 260206 08:22:04 inspector:44] Inspect method stats failed
+[W 260206 08:22:04 inspector:44] Inspect method conf failed
+[W 260206 08:22:04 inspector:44] Inspect method active failed
+[W 260206 08:22:04 inspector:44] Inspect method active_queues failed
+[W 260206 08:22:04 inspector:44] Inspect method registered failed
+[W 260206 08:22:04 inspector:44] Inspect method revoked failed
+[W 260206 08:22:04 inspector:44] Inspect method reserved failed
+[W 260206 08:40:19 web:1943] 401 GET /api/workers (10.0.8.2): FLOWER_UNAUTHENTICATED_API environment variable is required to enable API without authentication
+/home/cntt/OCR_CELERY/app/models.py:36: UserWarning: Field name "json" in "OCRDataResponse" shadows an attribute in parent "BaseModel"
+  class OCRDataResponse(BaseModel):
+[I 260206 09:31:03 command:168] Visit me at http://0.0.0.0:5555
+[I 260206 09:31:03 command:176] Broker: amqp://guest:**@localhost:5672//
+[I 260206 09:31:03 command:177] Registered tasks: 
+    ['celery.accumulate',
+     'celery.backend_cleanup',
+     'celery.chain',
+     'celery.chord',
+     'celery.chord_unlock',
+     'celery.chunks',
+     'celery.group',
+     'celery.map',
+     'celery.starmap',
+     'dispatch_and_process_task',
+     'ocr_process_task',
+     'resend_webhook_task',
+     'routing_and_preparation_task',
+     'save_results_to_db_task',
+     'send_webhook_task',
+     'verify_queue_task']
+[I 260206 09:31:03 mixins:228] Connected to amqp://guest:**@127.0.0.1:5672//
+[W 260206 09:47:07 web:1943] 404 GET /worker/verify_worker1%40aiserver (10.0.8.2): Unknown worker 'verify_worker1@aiserver'
+[W 260206 09:47:08 inspector:44] Inspect method stats failed
+[W 260206 09:47:08 inspector:44] Inspect method scheduled failed
+[W 260206 09:47:08 inspector:44] Inspect method reserved failed
+[W 260206 09:47:08 inspector:44] Inspect method revoked failed
+[W 260206 09:47:08 inspector:44] Inspect method registered failed
+[W 260206 09:47:08 inspector:44] Inspect method active_queues failed
+[W 260206 09:47:08 inspector:44] Inspect method conf failed
+[W 260206 09:47:08 inspector:44] Inspect method active failed
+/home/cntt/OCR_CELERY/app/models.py:36: UserWarning: Field name "json" in "OCRDataResponse" shadows an attribute in parent "BaseModel"
+  class OCRDataResponse(BaseModel):
+[I 260206 13:41:37 command:168] Visit me at http://0.0.0.0:5555
+[I 260206 13:41:37 command:176] Broker: amqp://guest:**@localhost:5672//
+[I 260206 13:41:37 command:177] Registered tasks: 
+    ['celery.accumulate',
+     'celery.backend_cleanup',
+     'celery.chain',
+     'celery.chord',
+     'celery.chord_unlock',
+     'celery.chunks',
+     'celery.group',
+     'celery.map',
+     'celery.starmap',
+     'dispatch_and_process_task',
+     'ocr_process_task',
+     'resend_webhook_task',
+     'routing_and_preparation_task',
+     'save_results_to_db_task',
+     'send_webhook_task',
+     'verify_queue_task']
+Traceback (most recent call last):
+  File "/home/cntt/anaconda3/envs/ocr/bin/celery", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/celery/__main__.py", line 15, in main
+    sys.exit(_main())
+             ^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/celery/bin/celery.py", line 227, in main
+    return celery(auto_envvar_prefix="CELERY")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/decorators.py", line 34, in new_func
+    return f(get_current_context(), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/flower/command.py", line 57, in flower
+    flower_app.start()
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/flower/app.py", line 72, in start
+    self.listen(self.options.port, address=self.options.address,
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/web.py", line 2281, in listen
+    server.listen(
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/tcpserver.py", line 183, in listen
+    sockets = bind_sockets(
+              ^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/netutil.py", line 162, in bind_sockets
+    sock.bind(sockaddr)
+OSError: [Errno 98] Address already in use
+/home/cntt/OCR_CELERY/app/models.py:36: UserWarning: Field name "json" in "OCRDataResponse" shadows an attribute in parent "BaseModel"
+  class OCRDataResponse(BaseModel):
+[I 260206 14:27:11 command:168] Visit me at http://0.0.0.0:5555
+[I 260206 14:27:11 command:176] Broker: amqp://guest:**@localhost:5672//
+[I 260206 14:27:11 command:177] Registered tasks: 
+    ['celery.accumulate',
+     'celery.backend_cleanup',
+     'celery.chain',
+     'celery.chord',
+     'celery.chord_unlock',
+     'celery.chunks',
+     'celery.group',
+     'celery.map',
+     'celery.starmap',
+     'dispatch_and_process_task',
+     'ocr_process_task',
+     'resend_webhook_task',
+     'routing_and_preparation_task',
+     'save_results_to_db_task',
+     'send_webhook_task',
+     'verify_queue_task']
+Traceback (most recent call last):
+  File "/home/cntt/anaconda3/envs/ocr/bin/celery", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/celery/__main__.py", line 15, in main
+    sys.exit(_main())
+             ^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/celery/bin/celery.py", line 227, in main
+    return celery(auto_envvar_prefix="CELERY")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1873, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/click/decorators.py", line 34, in new_func
+    return f(get_current_context(), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/flower/command.py", line 57, in flower
+    flower_app.start()
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/flower/app.py", line 72, in start
+    self.listen(self.options.port, address=self.options.address,
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/web.py", line 2281, in listen
+    server.listen(
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/tcpserver.py", line 183, in listen
+    sockets = bind_sockets(
+              ^^^^^^^^^^^^^
+  File "/home/cntt/anaconda3/envs/ocr/lib/python3.11/site-packages/tornado/netutil.py", line 162, in bind_sockets
+    sock.bind(sockaddr)
+OSError: [Errno 98] Address already in use
+[I 260209 09:15:07 command:28] 15 detected, shutting down
